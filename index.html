@@ -8,7 +8,7 @@
 body{margin:0;font-family:Arial,sans-serif;background:#f3e2b8;color:#3b2412}
 main{max-width:720px;margin:auto;padding:20px 16px 100px}
 .modal{background:#fff8e8;border:6px solid #b7791f;border-radius:18px;padding:22px}
-h1{color:#8a4b08}.card{background:#fff;border:1px solid #e5c07b;border-radius:12px;padding:14px;margin:12px 0}
+h1{color:#8a4b08}.card{background:#fff;border:1px solid #e5c07b;border-radius:12px;padding:14px;margin:12px 0;white-space:pre-line}
 .tag{background:#b7791f;color:#fff;padding:4px 10px;border-radius:20px;font-size:13px}
 button{background:#b7791f;color:#fff;border:0;border-radius:24px;padding:13px 22px;font-weight:bold}
 .nav{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:space-between;padding:14px;background:#f3e2b8}
@@ -29,32 +29,102 @@ section{display:none}section.ativa{display:block}textarea{width:100%;min-height:
 </section>
 
 <section>
-<span class="tag">Página 1</span><h1>Entendendo seu Card</h1>
-<div class="card"><b>Atk (Ataque)</b><p>Esse atributo marca a força física do jogador e de seus ataques corpo a corpo. Armas como espadas, shurikens etc somam com o atributo do jogador.</p></div>
-<div class="card"><b>Def (Defesa)</b><p>A defesa age como um escudo, ataques menores que a defesa não chegam ao hp.</p></div>
-<div class="card"><b>Hp (Vitalidade)</b><p>Essa é a barra de vida dos jogadores, o objetivo das lutas é zerar a do oponente.</p></div>
-<div class="card"><b>Ag (Agilidade)</b><p>Em cada luta o ninja que tiver mais Ag inicia a batalha. Ficar com 0 de ag causa morte.</p></div>
-<div class="card"><b>Ck (Chakra)</b><p>O chakra não só é a bateria dos ninjas, como também é parte da vida, zerar o chakra causa morte.</p></div>
+<span class="tag">Página 1</span><h1>📊 Entendendo seu Card (Atributos)</h1>
+<div class="card"><b>Atk (Ataque):</b> Define a força bruta e o dano que você causa ao oponente.</div>
+<div class="card"><b>Def (Defesa):</b> Sua resistência pessoal; dita quanto dano você consegue mitigar ou suportar.</div>
+<div class="card"><b>Hp (Vida):</b> Sua barra de saúde. Se chegar a zero, você está fora.</div>
+<div class="card"><b>Ag (Agilidade):</b> Define quem ataca primeiro e sua capacidade de esquiva.</div>
+<div class="card"><b>Ck (Chakra):</b> O combustível para seus Jutsus. Use com sabedoria para não ficar sem.</div>
 </section>
 
 <section>
-<span class="tag">Página 2</span><h1>As 4 Etapas do Combate</h1>
-<div class="card"><h2>1. Apresentação</h2><p>Todos enviam seus cards e o juiz organiza a arena. Envie seu card com a legenda do seu ATK atualizada.</p></div>
-<div class="card"><h2>2. Preparação</h2><p>Ative doujutsus, jutsus de suporte ou equipe itens. A ordem é pela Agilidade, no empate age quem apresentou o card primeiro e o Boss sempre age por último.</p></div>
-<div class="card"><h2>3. Combate</h2><p>Declare no resumo do card principal o que está Ativo/Equipado. Acadêmico tem 3 opções de ataque/contra-ataque e 1 desvio, o Kawarimi. Sem declarar, o juiz considera que você está lutando sem nada.</p></div>
-<div class="card"><h2>4. Finalização</h2><p>Quando o HP de um lado zera ou o Chakra acaba.</p></div>
+<span class="tag">Página 2</span><h1>Temos 4 Etapas no Combate</h1>
+<div class="card"><h2>1. Apresentação</h2>É o momento de "dar as caras". Todos os combatentes enviam seus cards e o juiz organiza a arena.
+&gt; Dica: Sempre envie seu card com a legenda do seu ATK atualizada.</div>
+<div class="card"><h2>2. Preparação</h2>Momento estratégico. Aqui você ativa Doujutsus (Sharingan, Byakugan), Jutsus de Suporte (Sensorial) ou equipa itens.
+&gt; Atenção: A ordem no combate é definida pela Agilidade. Quem é mais rápido, age antes, Porém se tiver mesma velocidade vai quem apresentou o card primeiro. O Boss sempre age por último.</div>
+<div class="card"><h2>3. Combate</h2>O Combate começa, vc ataque e usa tudo que tiver e no final no resumo que vc faz no card principal você deve declarar o que está Ativo/Equipado para o juiz.(geralmente é oque equipamos/ativamos na preparação)
+
+<i>Por ser acadêmico:</i>
+- Você tem 3 opções de ataque/contra-ataque. (Ataque com Kunai,Shuriken ou vc mesmo atacar.
+- Você tem 1 opção de desvio.(o Kawarimi)
+- Se não declarar o que está usando, o juiz considerará que você está lutando sem nada. Pois ele pode acabar se confundindo no meio do combate sem os ativos</div>
+<div class="card"><h2>4. Finalização</h2>Ocorre quando o HP de um lado zera ou quando o Chakra acaba, impossibilitando a continuidade da luta.</div>
 </section>
 
 <section>
-<span class="tag">Página 3</span><h1>Jutsus e Equipamentos</h1>
-<div class="card"><h2>Kawarimi no Jutsu</h2><p><b>Rank C · Ck: 400</b></p><p>Troca de lugar com outro objeto no instante do ataque. Velocidade 1 e soma com Ag. Doujutsus e sensoriais impedem o uso.</p></div>
-<div class="card"><h2>Bunshin no Jutsu</h2><p><b>Rank C · Ck: 500 por clone</b></p><p>Cria até dois clones ilusórios sem corpo físico. Doujutsus e sensoriais diferenciam os clones.</p></div>
-<div class="card"><h2>Kunai</h2><p><b>Rank C · Atk: +1.000 · Ag: 200</b></p><p>Adaga negra para pressionar e esfaquear. Arremessada é velocidade 1 e precisa equipar outra. Não pode ser upada.</p></div>
-<div class="card"><h2>Shurikens</h2><p><b>Rank C · Atk: 2.000x2 · Ag: 200</b></p><p>Pode multiplicar o dano em um alvo ou dividir em dois. Velocidade 1.</p></div>
+<span class="tag">Página 3</span><h1>Jutsus e Equipamentos Iniciais</h1>
+<div class="card"><h2>Kawarimi no jutsu</h2>Rank C
+Ck: 400
+(O usuário troca de lugar com outro objeto no instante do ataque, enganando o inimigo e criando abertura para fugir)(Velocidade 1 e soma com ag, doujutsus e sensoriais de qualquer tipo impedem o uso desse jutsu)
+
+&gt; Ação</div>
+<div class="card"><h2>Shurikens</h2>Rank C
+Atk: 2.000x2
+Ag: 200
+(Essas estrelas metálicas afiadas possuem quatro pontas e são utilizadas tanto em combates à distância.)(Pode atacar como alvo único multiplicando o dano por dois ou dividir em dois alvos o dano. Velocidade 1)
+
+&gt; Ação</div>
+<div class="card"><h2>Kunai</h2>Rank C
+Atk: +1.000
+Ag: 200
+(É uma espécie de Adaga negra com o objetivo de pressionar e esfaquear, pode também causar danos ao ser lançada, apesar de não ser esse o seu objetivo.)(Não pode ser upada, ao ser arremessada é velocidade 1, se arremessada, deve ser equipada outra caso queira continuar usando)
+
+&gt; Ação</div>
+<div class="card"><h2>Bunshin no jutsu</h2>Rank C
+Ck: 500p/clone
+(O usuário cria imagens ilusórias de si mesmo sem corpo físico, usadas para confundir o inimigo.)(Pode criar até dois clones desta forma, esses clones não usam nada do original, doujutsus e sensoriais diferenciam os clones)
+
+&gt; Ação</div>
 </section>
 
 <section>
-<span class="tag">Página 4</span><h1>Questionário de Admissão</h1>
+<span class="tag">Página 4</span><h1>Modelo da Luta</h1>
+<p>Esses 4 primeiros textos são os modelo da luta. Seguindo cada etapa dessa. Vocês irão passar por cada uma, sendo a 1 - primeira, apenas apresentar o card do personagem.</p>
+<div class="card">Ex: 📷 Atk: 1.000
+
+Apenas isso. Sendo o valor do atk que esteja no seu card. Sempre lembrar de por o atk do card. Sempre.</div>
+<div class="card">2 - Na segunda, vocês irão ativar o que for ativavel. Como ces são iniciantes, vocês só tem a kunai e o clone como ativação / equipamento que ficam ativos equipados.
+
+Ex: Atk: 1.000 (caso use kunai, ce soma os dois atk) = Atk: 2.000 (Kunai)
+
+Passo:
+Ck: 500 bunshin
+Ag: 200 kunai
+
+Restante:
+Ck: 500
+Ag: 800
+
+Ativos/ equipados:
+- Bunshin
+- Kunai
+
+&gt; Ação (Apenas depois)
+
+Esse é um modelo de passo, ce vai usar muito ele, é bom salvar.</div>
+<div class="card">3 - aqui vocês vão se matar.
+Não ataca até chegar aqui. Após aqui, ce só vai mandar card de ativação uma vez, o restante vai ser só no Passo...
+
+Card novo só se for outras habilidades ou shuriken, que não pode ser ativa.</div>
+<div class="card">4 - Aqui acabou. Alguém ficou sem ck ou Ag pra continuar, e o oponente ganhou.</div>
+<div class="card"><b>Passo:</b>
+Ck: ???
+Ag: ???
+
+Restante:
+Ck: ???
+Ag: ???
+
+Ativos/ equipados:
+- ???
+- ???
+
+&gt; Ação (Apenas depois)</div>
+</section>
+
+<section>
+<span class="tag">Página 5</span><h1>Questionário de Admissão</h1>
 <p>1. O que acontece se esquecer de colocar Ativo/Equipado?</p><textarea></textarea>
 <p>2. Qual é o desempate se dois jogadores tiverem a mesma Agilidade?</p><textarea></textarea>
 <p>3. Em qual etapa ativar doujutsu/equipamento?</p><textarea></textarea>
@@ -66,8 +136,12 @@ section{display:none}section.ativa{display:block}textarea{width:100%;min-height:
 <section>
 <span class="tag">Última etapa</span><h1>Teste dos Guizos</h1>
 <p>Sunagakure não pode esperar nem mais um dia. Os ninjas patifes contam os segundos para esmagar a recém-formada vila, por isso o poder militar precisa crescer.</p>
-<div class="card"><h2>Participantes</h2><p>Até 3 acadêmicos</p><p>-</p><p>-</p><p>-</p></div>
-<div class="card"><p><b>Horário:</b> 00:00</p><p><b>Responsável:</b> seu PP</p></div>
+<div class="card"><h2>Participantes</h2>Até 3 acadêmicos
+-
+-
+-</div>
+<div class="card"><b>Horário:</b> 00:00
+<b>Responsável:</b> seu PP</div>
 </section>
 
 </div></main>
