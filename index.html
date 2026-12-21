@@ -6,13 +6,12 @@
 <title>Academia de Sunagakure</title>
 <style>
 body{margin:0;font-family:Arial,sans-serif;background:#f3e2b8;color:#3b2412}
-main{max-width:720px;margin:auto;padding:20px 16px 100px}
+main{max-width:720px;margin:auto;padding:20px 16px 40px}
 .modal{background:#fff8e8;border:6px solid #b7791f;border-radius:18px;padding:22px}
 h1{color:#8a4b08}
 .card{background:#fff;border:1px solid #e5c07b;border-radius:12px;padding:14px;margin:12px 0;white-space:pre-line}
 .tag{background:#b7791f;color:#fff;padding:4px 10px;border-radius:20px;font-size:13px}
-button{background:#b7791f;color:#fff;border:0;border-radius:24px;padding:13px 22px;font-weight:bold}
-.nav{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:space-between;padding:14px;background:#f3e2b8}
+button{background:#b7791f;color:#fff;border:0;border-radius:24px;padding:13px 22px;font-weight:bold;margin:8px 4px}
 section{display:none}section.ativa{display:block}
 .inicio{text-align:center}.inicio h1{font-size:40px}
 label{display:block;background:#fff;border:1px solid #e5c07b;border-radius:10px;padding:10px;margin:6px 0}
@@ -28,9 +27,54 @@ input[type=text]{width:100%;padding:12px;border-radius:10px;border:1px solid #b7
 <h1>Academia de Sunagakure</h1>
 <h2>Shino Sensei</h2>
 <p>Shino vai te ensinar por aqui como se joga o nosso RPG.</p>
+<button onclick="ir(1)">Iniciar Treino</button>
+</section>
+
+<section>
+<span class="tag">Introdução</span><h1>Introdução</h1>
 <p>Aqui você irá aprender sobre as 4 etapas do combate, o card e seus atributos, os cards iniciais, o uso dos cards, o modelo da luta, a apresentação e a preparação, e como rivalizar.</p>
 <div class="card"><h2>Teste dos Guizos</h2>Sunagakure não pode esperar nem mais um dia. Os ninjas patifes contam os segundos para esmagar a recém-formada vila, por isso o poder militar precisa crescer.
 
 Participantes: Até 3 acadêmicos
 Horário: 00:00
 Responsável: seu PP</div>
+<button onclick="ir(0)">Voltar</button><button onclick="ir(2)">Continuar</button>
+</section>
+
+<section>
+<span class="tag">4 Etapas</span><h1>Temos 4 Etapas no Combate</h1>
+<div class="card"><h2>1. Apresentação</h2>É o momento de "dar as caras". Todos os combatentes enviam seus cards e o juiz organiza a arena.
+&gt; Dica: Sempre envie seu card com a legenda do seu ATK atualizada.
+
+Aqui não entra jutsu nenhum, é só apresentar o card.</div>
+<div class="card"><h2>2. Preparação</h2>Momento estratégico. Aqui você ativa Doujutsus (Sharingan, Byakugan), Jutsus de Suporte (Sensorial) ou equipa itens.
+&gt; Atenção: A ordem no combate é definida pela Agilidade. Quem é mais rápido, age antes, Porém se tiver mesma velocidade vai quem apresentou o card primeiro. O Boss sempre age por último.
+
+Como ces são iniciantes, vocês só tem a kunai e o clone como ativação / equipamento que ficam ativos equipados.</div>
+<div class="card"><h2>3. Combate</h2>O Combate começa, vc ataque e usa tudo que tiver e no final no resumo que vc faz no card principal você deve declarar o que está Ativo/Equipado para o juiz.(geralmente é oque equipamos/ativamos na preparação)
+
+<i>Por ser acadêmico:</i>
+- Você tem 3 opções de ataque/contra-ataque. (Ataque com Kunai,Shuriken ou vc mesmo atacar.
+- Você tem 1 opção de desvio.(o Kawarimi)
+- Se não declarar o que está usando, o juiz considerará que você está lutando sem nada. Pois ele pode acabar se confundindo no meio do combate sem os ativos
+
+Ataque com Kunai, ataque com Shuriken que não pode ser ativa, vc mesmo atacar, e o desvio com Kawarimi. O Bunshin continua em cena até o inimigo o atk e tire ele de cena.</div>
+<div class="card"><h2>4. Finalização</h2>Ocorre quando o HP de um lado zera ou quando o Chakra acaba, impossibilitando a continuidade da luta.</div>
+<button onclick="ir(1)">Voltar</button><button onclick="ir(3)">Continuar</button>
+</section>
+
+<section>
+<span class="tag">O Card</span><h1>📊 Entendendo seu Card (Atributos)</h1>
+<div class="card"><b>Card de exemplo do acadêmico</b>
+Atk: 1.000
+Def: 1.000
+Hp: 1.000
+Ag: 1.000
+Ck: 1.000</div>
+<div class="card"><b>Atk (Ataque): 1.000</b>
+Define a força bruta e o dano que você causa ao oponente. É o valor que tu apresenta. Com a kunai equipada soma +1.000 e vai pra 2.000.</div>
+<div class="card"><b>Def (Defesa): 1.000</b>
+Sua resistência pessoal; dita quanto dano você consegue mitigar ou suportar.</div>
+<div class="card"><b>Hp (Vida): 1.000</b>
+Sua barra de saúde. Se chegar a zero, você está fora.</div>
+<div class="card"><b>Ag (Agilidade): 1.000</
