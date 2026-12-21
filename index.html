@@ -25,7 +25,7 @@ section{display:none}section.ativa{display:block}textarea{width:100%;min-height:
 <h2>Shino Sensei</h2>
 <p>Shino vai te ensinar por aqui como se joga o nosso RPG.</p>
 <p>Aqui você irá aprender sobre o card, seus atributos, as habilidades e como funciona nosso RPG.</p>
-<div class="card"><b>Aperta Continuar pra começar</b></div>
+<div class="card"><b>Aperta Iniciar Treino pra começar</b></div>
 </section>
 
 <section>
@@ -71,7 +71,7 @@ section{display:none}section.ativa{display:block}textarea{width:100%;min-height:
 </section>
 
 </div></main>
-<div class="nav"><button onclick="mudar(-1)">Voltar</button><button onclick="mudar(1)">Continuar</button></div>
+<div class="nav"><button onclick="mudar(-1)">Voltar</button><button id="btn" onclick="mudar(1)">Iniciar Treino</button></div>
 <script>
 var atual=0;
 var telas=document.querySelectorAll("section");
@@ -81,6 +81,7 @@ function mudar(n){
  if(atual<0)atual=0;
  if(atual>telas.length-1)atual=telas.length-1;
  telas[atual].classList.add("ativa");
+ document.getElementById("btn").innerText = atual==0 ? "Iniciar Treino" : "Continuar";
  window.scrollTo(0,0);
 }
 </script>
