@@ -372,3 +372,21 @@ var secoes=document.querySelectorAll('section');
 secoes[4].querySelector('.panel').innerHTML=secoes[5].querySelector('.panel').innerHTML;
 secoes[5].querySelector('.panel').innerHTML='<h2>Você terminou a Academia 🎓</h2><p>Agora você já sabe ler seu card, usar os cards iniciais e montar sua jogada nas 4 etapas do combate.</p><div class="notice"><strong>Próximo passo:</strong> chegando na vila, você passará pelo <strong>teste dos guizos</strong>. Boa sorte, acadêmico.</div><p>— Shino Sensei</p>';
 </script> 
+
+<script>
+var perguntas=[
+["Oponente tem Def 1.500. Seu Atk é 1.000 e você equipou Kunai (+1.000). Seu ataque passa?",["Sim, Atk total 2.000 passa da Def","Não, Kunai não soma no Atk","Só passa se usar Bunshin junto"],0],
+["Você tem 600 de Ck. Dá pra usar Kawarimi (700 Ck)?",["Dá, fica devendo 100","Não, Ck insuficiente","Dá se tiver Kunai equipada"],1],
+["Ativou Bunshin mas esqueceu de declarar nos Ativos. O juiz pode considerar o quê?",["Que tá ativo do mesmo jeito","Que você tá lutando sem nada","Que você perdeu na hora"],1],
+["Você e o oponente têm a mesma Agilidade. Quem age primeiro?",["Quem apresentou o card primeiro","Quem tem mais Hp","O Boss"],0],
+["Quer lançar Shuriken. Em qual etapa?",["Preparação, equipando ela","Apresentação","Só no Combate, ela não equipa"],2],
+["Seu Ck zerou mas seu Hp tá cheio. E aí?",["A luta pode terminar, você não consegue continuar","Nada acontece","Seu Hp zera junto"],0],
+["Na Apresentação, seu Atk é 1.000. O que você escreve?",["Atk: 2.000 (Kunai)","Atk: 1.000, sem somar a Kunai ainda","Não precisa escrever Atk"],1],
+["Oponente atacou e você quer escapar sem perder Hp. Usa o quê?",["Bunshin","Kawarimi, gastando 700 Ck","Shuriken"],1],
+["Você tem 1.000 Ck. Usou Bunshin (500 Ck). Sobrou quanto?",["1.000 Ck","500 Ck","0 Ck"],1],
+["Com 500 Ck sobrando, dá pra usar Kawarimi (700 Ck)?",["Não, falta Ck","Dá, sobra 200","Dá se declarar nos Ativos"],0],
+["Oponente tem Hp 1.000 e Def 500. Você lança Shuriken (Atk 2.000). E aí?",["Nada acontece","Ele perde só 500 de Hp","O Atk passa da Def e o Hp dele zera"],2],
+["Você tem 800 Ag. Equipou Kunai (200 Ag) e quer lançar Shuriken (500 Ag). Dá?",["Dá, gasta 700 no total e sobra 100","Não, Shuriken gasta Ck","Não, só uma arma por luta"],0],
+["Contra um Boss, em que ordem ele age?",["Primeiro, porque é o mais forte","Por último, sempre","Na ordem da Agilidade dele"],1],
+["No Combate, suas opções de ataque como acadêmico são:",["Rasengan, Chidori e Kunai","Kunai, Shuriken ou atacar você mesmo","Só Bunshin"],1],
+["Já declarou Kunai e Bunshin nos Ativos. Precisa mandar os cards de novo no Combate?",["Sim, toda rodada","Não, depois é só no
