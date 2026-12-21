@@ -278,3 +278,91 @@ function corrigirNovo(){
   caixa.scrollIntoView({behavior:'smooth'});
 }
 </script>
+<script>
+document.querySelectorAll('section')[5].querySelector('.panel').innerHTML = `
+<h2>Teste final da Academia</h2>
+<p>15 perguntas de situação real de luta. Precisa de pelo menos 70% pra passar.</p>
+<h3>1. Oponente tem Def 1.500. Seu Atk é 1.000 e você equipou Kunai (+1.000). Seu ataque passa?</h3>
+<label><input type="radio" name="n1" value="1"> Sim, Atk total 2.000 passa da Def</label>
+<label><input type="radio" name="n1" value="0"> Não, Kunai não soma no Atk</label>
+<label><input type="radio" name="n1" value="0"> Só passa se usar Bunshin junto</label>
+<h3>2. Você tem 600 de Ck. Dá pra usar Kawarimi (700 Ck)?</h3>
+<label><input type="radio" name="n2" value="0"> Dá, fica devendo 100</label>
+<label><input type="radio" name="n2" value="1"> Não, Ck insuficiente</label>
+<label><input type="radio" name="n2" value="0"> Dá se tiver Kunai equipada</label>
+<h3>3. Na Preparação você ativou Bunshin mas esqueceu de declarar nos Ativos. O juiz pode considerar o quê?</h3>
+<label><input type="radio" name="n3" value="0"> Que o Bunshin tá ativo do mesmo jeito</label>
+<label><input type="radio" name="n3" value="1"> Que você tá lutando sem nada</label>
+<label><input type="radio" name="n3" value="0"> Que você perdeu a luta na hora</label>
+<h3>4. Você e o oponente têm a mesma Agilidade. Quem age primeiro?</h3>
+<label><input type="radio" name="n4" value="1"> Quem apresentou o card primeiro</label>
+<label><input type="radio" name="n4" value="0"> Quem tem mais Hp</label>
+<label><input type="radio" name="n4" value="0"> O Boss</label>
+<h3>5. Quer lançar Shuriken. Em qual etapa?</h3>
+<label><input type="radio" name="n5" value="0"> Preparação, equipando ela</label>
+<label><input type="radio" name="n5" value="0"> Apresentação</label>
+<label><input type="radio" name="n5" value="1"> Só no Combate, ela não equipa</label>
+<h3>6. Seu Ck zerou mas seu Hp tá cheio. E aí?</h3>
+<label><input type="radio" name="n6" value="1"> A luta pode terminar, você não consegue continuar</label>
+<label><input type="radio" name="n6" value="0"> Nada acontece, Ck não importa</label>
+<label><input type="radio" name="n6" value="0"> Seu Hp zera junto</label>
+<h3>7. Na Apresentação, seu Atk é 1.000. O que você escreve?</h3>
+<label><input type="radio" name="n7" value="0"> Atk: 2.000 (Kunai)</label>
+<label><input type="radio" name="n7" value="1"> Atk: 1.000, sem somar a Kunai ainda</label>
+<label><input type="radio" name="n7" value="0"> Não precisa escrever Atk</label>
+<h3>8. Oponente atacou e você quer escapar sem perder Hp. Usa o quê?</h3>
+<label><input type="radio" name="n8" value="0"> Bunshin</label>
+<label><input type="radio" name="n8" value="1"> Kawarimi, gastando 700 Ck</label>
+<label><input type="radio" name="n8" value="0"> Shuriken</label>
+<h3>9. Você tem 1.000 Ck. Usou Bunshin (500 Ck) na Preparação. Sobrou quanto?</h3>
+<label><input type="radio" name="n9" value="0"> 1.000 Ck</label>
+<label><input type="radio" name="n9" value="1"> 500 Ck</label>
+<label><input type="radio" name="n9" value="0"> 0 Ck</label>
+<h3>10. Com esses 500 Ck que sobraram, dá pra usar Kawarimi (700 Ck) depois?</h3>
+<label><input type="radio" name="n10" value="1"> Não, falta Ck</label>
+<label><input type="radio" name="n10" value="0"> Dá, sobra 200</label>
+<label><input type="radio" name="n10" value="0"> Dá se declarar nos Ativos</label>
+<h3>11. Oponente tem Hp 1.000 e Def 500. Você lança Shuriken (Atk 2.000). O que acontece?</h3>
+<label><input type="radio" name="n11" value="0"> Nada, Shuriken não causa dano</label>
+<label><input type="radio" name="n11" value="0"> Ele perde só 500 de Hp</label>
+<label><input type="radio" name="n11" value="1"> O Atk passa da Def e o Hp dele zera</label>
+<h3>12. Você tem 800 Ag. Equipou Kunai (200 Ag) e quer lançar Shuriken (500 Ag) no Combate. Dá?</h3>
+<label><input type="radio" name="n12" value="1"> Dá, gasta 700 Ag no total e sobra 100</label>
+<label><input type="radio" name="n12" value="0"> Não, Shuriken gasta Ck</label>
+<label><input type="radio" name="n12" value="0"> Não, só pode usar uma arma por luta</label>
+<h3>13. Contra um Boss, em que ordem ele age?</h3>
+<label><input type="radio" name="n13" value="0"> Primeiro, porque é o mais forte</label>
+<label><input type="radio" name="n13" value="1"> Por último, sempre</label>
+<label><input type="radio" name="n13" value="0"> Na ordem da Agilidade dele</label>
+<h3>14. No Combate, quais são suas opções de ataque como acadêmico?</h3>
+<label><input type="radio" name="n14" value="0"> Rasengan, Chidori e Kunai</label>
+<label><input type="radio" name="n14" value="1"> Kunai, Shuriken ou atacar você mesmo</label>
+<label><input type="radio" name="n14" value="0"> Só Bunshin</label>
+<h3>15. Você já declarou Kunai e Bunshin nos Ativos. No meio do Combate, precisa mandar os cards deles de novo?</h3>
+<label><input type="radio" name="n15" value="0"> Sim, toda rodada</label>
+<label><input type="radio" name="n15" value="1"> Não, depois é só registrar no Passo. Card novo só pra habilidade nova ou Shuriken</label>
+<label><input type="radio" name="n15" value="0"> Sim, mas só o do Bunshin</label>
+<p><button onclick="corrigirFinal()">Ver meu resultado</button></p>
+<div id="resultadoFinal" style="display:none;padding:14px;border-radius:11px;font-size:20px;font-weight:bold;text-align:center"></div>`;
+function corrigirFinal(){
+  var pontos=0, faltou=0, total=15;
+  for(var i=1;i<=total;i++){
+    var m=document.querySelector('input[name="n'+i+'"]:checked');
+    if(!m) faltou++;
+    else if(m.value==='1') pontos++;
+  }
+  var caixa=document.getElementById('resultadoFinal');
+  caixa.style.display='block';
+  if(faltou>0){
+    caixa.style.background='#5a3a1a'; caixa.style.color='#ffd9a0';
+    caixa.textContent='Faltou responder '+faltou+' pergunta(s) vei!';
+  } else {
+    var pct=Math.round(pontos/total*100);
+    var aprovado=pct>=70;
+    caixa.style.background=aprovado?'#1e4d2b':'#5a1f1f';
+    caixa.style.color=aprovado?'#b6f0c2':'#ffc2c2';
+    caixa.innerHTML=(aprovado?'✅ APROVADO!':'❌ REPROVADO')+'<br><span style="font-size:44px">'+pct+'%</span><br>Você acertou '+pontos+' de '+total+' questões<br><div style="background:#00000055;border-radius:999px;height:16px;margin-top:12px;overflow:hidden"><div style="background:'+(aprovado?'#4caf50':'#e53935')+';height:100%;width:'+pct+'%"></div></div><br>'+(aprovado?'Tá pronto pro teste dos guizos!':'Volta nas páginas e tenta de novo.');
+  }
+  caixa.scrollIntoView({behavior:'smooth'});
+}
+</script>
