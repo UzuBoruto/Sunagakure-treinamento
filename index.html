@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Treinamento Sunagakure</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:#f3e2b8;color:#3b2412}
+main{max-width:720px;margin:auto;padding:20px 16px 90px}
+.modal{background:#fff8e8;border:6px solid #b7791f;border-radius:18px;padding:22px;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+h1{color:#8a4b08;margin-top:0}h2{color:#b7791f}.tag{display:inline-block;background:#b7791f;color:#fff;padding:4px 10px;border-radius:20px;font-size:13px}
+.card{background:#fff;border:1px solid #e5c07b;border-radius:12px;padding:14px;margin:12px 0}
+button{background:#b7791f;color:#fff;border:0;border-radius:24px;padding:13px 22px;font-size:16px;font-weight:bold}
+.nav{position:fixed;left:0;right:0;bottom:0;display:flex;justify-content:space-between;padding:14px;background:rgba(243,226,184,.95)}
+textarea{width:100%;min-height:70px;border:1px solid #d9a441;border-radius:10px;padding:10px;margin:6px 0 16px}
+.hidden{display:none}
+</style>
+</head>
+<body>
+<main><section class="modal" id="tela"></section></main>
+<div class="nav"><button onclick="mudar(-1)">Voltar</button><button onclick="mudar(1)">Continuar</button></div>
+<script>
+const telas=[
+`<span class="tag">Página 1</span><h1>Entendendo seu Card</h1>
+<div class="card"><b>Atk (Ataque)</b><p>Força bruta e dano que você causa ao oponente.</p></div>
+<div class="card"><b>Def (Defesa)</b><p>Sua resistência pessoal, quanto dano você consegue suportar.</p></div>
+<div class="card"><b>Hp (Vida)</b><p>Sua barra de saúde. Se chegar a zero, você está fora.</p></div>
+<div class="card"><b>Ag (Agilidade)</b><p>Define quem ataca primeiro e sua capacidade de esquiva.</p></div>
+<div class="card"><b>Ck (Chakra)</b><p>O combustível para seus jutsus. Use com sabedoria.</p></div>`,
+`<span class="tag">Página 2</span><h1>As 4 Etapas do Combate</h1>
+<div class="card"><h2>1. Apresentação</h2><p>Todos enviam seus cards e o juiz organiza a arena.</p><p><b>Dica:</b> envie seu card com a legenda do seu ATK atualizada.</p></div>
+<div class="card"><h2>2. Preparação</h2><p>Ative doujutsus, jutsus de suporte ou equipe itens.</p><p>A ordem é definida pela Agilidade. No empate, age quem apresentou o card primeiro. O Boss sempre age por último.</p></div>
+<div class="card"><h2>3. Combate</h2><p>Declare no resumo do card principal o que está Ativo/Equipado para o juiz.</p><p>Acadêmico tem 3 opções de ataque/contra-ataque e 1 opção de desvio, o Kawarimi.</p><p>Se não declarar, o juiz considerará que você está lutando sem nada.</p></div>
+<div class="card"><h2>4. Finalização</h2><p>Ocorre quando o HP de um lado zera ou quando o Chakra acaba.</p></div>`,
+`<span class="tag">Página 3</span><h1>Jutsus e Equipamentos</h1>
+<div class="card"><h2>Kawarimi no Jutsu</h2><p><b>Rank C · Ck: 400</b></p><p>Troca de lugar com outro objeto no instante do ataque. Velocidade 1 e soma com Ag. Doujutsus e sensoriais impedem o uso.</p></div>
+<div class="card"><h2>Bunshin no Jutsu</h2><p><b>Rank C · Ck: 500 por clone</b></p><p>Cria até dois clones ilusórios sem corpo físico. Doujutsus e sensoriais diferenciam os clones.</p></div>
+<div class="card"><h2>Kunai</h2><p><b>Rank C · Atk: +1.000 · Ag: 200</b></p><p>Adaga negra para pressionar e esfaquear. Ao ser arremessada é velocidade 1 e deve ser equipada outra para continuar usando. Não pode ser upada.</p></div>
+<div class="card"><h2>Shurikens
