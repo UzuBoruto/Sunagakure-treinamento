@@ -185,6 +185,37 @@ function corrigir(){
     'Você acertou '+pontos+' de 4.' + (pontos===4 ? ' Perfeito, tá pronto pro teste dos guizos!' : ' Volta nas páginas anteriores e tenta de novo.');
 }
 </script>
+<script>
+function corrigirNovo(){
+  var pontos=0, faltou=0, total=15;
+  for(var i=1;i<=total;i++){
+    var m=document.querySelector('input[name="n'+i+'"]:checked');
+    if(!m) faltou++;
+    else if(m.value==='1') pontos++;
+  }
+  var caixa=document.getElementById('resultadoNovo');
+  caixa.style.display='block';
+  if(faltou>0){
+    caixa.style.background='#5a3a1a'; caixa.style.color='#ffd9a0';
+    caixa.textContent='Faltou responder '+faltou+' pergunta(s) vei!';
+    caixa.scrollIntoView({behavior:'smooth'});
+    return;
+  }
+  var pct=Math.round(pontos/total*100);
+  var aprovado=pct>=70;
+  caixa.style.background=aprovado?'#1e4d2b':'#5a1f1f';
+  caixa.style.color=aprovado?'#b6f0c2':'#ffc2c2';
+  caixa.innerHTML=
+    (aprovado?'✅ APROVADO!':'❌ REPROVADO')+'<br>'+
+    '<span style="font-size:44px">'+pct+'%</span><br>'+
+    'Você acertou '+pontos+' de '+total+' questões<br>'+
+    '<div style="background:#00000055;border-radius:999px;height:16px;margin-top:12px;overflow:hidden">'+
+    '<div style="background:'+(aprovado?'#4caf50':'#e53935')+';height:100%;width:'+pct+'%"></div></div>'+
+    '<br>'+(aprovado?'Tá pronto pro teste dos guizos!':'Volta nas páginas e tenta de novo.');
+  caixa.scrollIntoView({behavior:'smooth'});
+}
+    </script>
+  
 </body>
 </html>
 <script>
