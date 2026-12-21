@@ -240,6 +240,8 @@ Ativos/ equipados:
 </main>
 
 <script>
+const mainEl = document.querySelector('main');
+document.querySelectorAll('main section').forEach(s => mainEl.insertBefore(s, document.querySelector('.actions')));
 const pages = [...document.querySelectorAll('main > section')];
 const navButtons = [...document.querySelectorAll('nav button')];
 const prevButton = document.getElementById('prev');
