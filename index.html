@@ -366,3 +366,9 @@ function corrigirFinal(){
   caixa.scrollIntoView({behavior:'smooth'});
 }
 </script>
+
+<script>
+var secoes=document.querySelectorAll('section');
+secoes[4].querySelector('.panel').innerHTML=secoes[5].querySelector('.panel').innerHTML;
+secoes[5].querySelector('.panel').innerHTML='<h2>Você terminou a Academia 🎓</h2><p>Agora você já sabe ler seu card, usar os cards iniciais e montar sua jogada nas 4 etapas do combate.</p><div class="notice"><strong>Próximo passo:</strong> chegando na vila, você passará pelo <strong>teste dos guizos</strong>. Boa sorte, acadêmico.</div><p>— Shino Sensei</p>';
+</script> 
