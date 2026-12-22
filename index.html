@@ -183,13 +183,53 @@ Ativos/ equipados:
 <label><input type="radio" name="q5" value="1"> Por último</label>
 <h3>6. Faça as três etapas na prática:</h3>
 <p>R:</p><textarea rows="12"></textarea>
-<div class="actions"><button onclick="ir(15)">Voltar</button><button onclick="finalizar()">Obter resultado</button></div>
+<div class="actions"><button onclick="ir(4)">Voltar</button><button onclick="finalizar()">Obter resultado</button></div>
+</div>
 </section>
-  <section>
+<section>
 <div class="panel" style="text-align:center">
 <h2>🎉 Parabéns, você concluiu o teste!</h2>
 <p>Seu resultado é:</p>
 <div id="pctFinal" style="font-size:64px;font-weight:bold"></div>
+<p id="resumoFinal"></p>
+<div id="errosFinal" style="text-align:left"></div>
+<p>Tire um print desta tela e envie para o seu avaliador.</p>
+</div>
+</section>
+</main>
+<script>
+function ir(n){
+  document.querySelectorAll('section').forEach(function(s,i){
+    s.classList.toggle('active', i===n);
+  });
+  window.scrollTo(0,0);
+}
+function finalizar(){
+  var gabarito=[
+    '1. O juiz considera que você está lutando sem nada',
+    '2. Quem se apresentou primeiro',
+    '3. Preparação',
+    '4. Porque você fica sem conseguir lutar e a luta pode terminar',
+    '5. Por último'
+  ];
+  var pontos=0,faltou=0,erros='';
+  for(var i=1;i<=5;i++){
+    var m=document.querySelector('input[name="q'+i+'"]:checked');
+    if(!m) faltou++;
+    else if(m.value==='1') pontos++;
+    else erros+='<p>❌ Você errou a questão '+gabarito[i-1].split('.')[0]+'.<br>Resposta certa: <b>'+gabarito[i-1]+'</b></p>';
+  }
+  if(faltou>0){alert('Faltou responder '+faltou+' pergunta(s)!');return;}
+  var pct=pontos/5*100;
+  document.getElementById('pctFinal').textContent=pct+'%';
+  document.getElementById('resumoFinal').textContent='Você acertou '+pontos+' de 5 questões'+(pct>=70?' e foi APROVADO! ✅':' e foi REPROVADO ❌');
+  document.getElementById('errosFinal').innerHTML=erros||'<p style="text-align:center">🌟 Você não errou nenhuma questão!</p>';
+  document.querySelectorAll('input,textarea,button').forEach(function(el){el.disabled=true;});
+  ir(6);
+}
+</script>
+</body>
+</html>old"></div>
 <p id="resumoFinal"></p>
 <div id="errosFinal" style="text-align:left"></div>
 <p>Tire um print desta tela e envie para o seu avaliador.</p>
