@@ -164,7 +164,21 @@ Ativos/ equipados:
 <label><input type="radio" name="q3" value="0"> Apresentação</label>
 <label><input type="radio" name="q3" value="1"> Preparação</label>
 <label><input type="radio" name="q3" value="0"> Finalização</label>
-
+<h3>4. Por que é perigoso gastar todo o seu CK (Chakra) ou Ag (Agilidade) rapidamente?</h3>
+<label><input type="radio" name="q4" value="0"> Porque seu Hp diminui junto</label>
+<label><input type="radio" name="q4" value="1"> Porque você fica sem conseguir lutar e a luta pode terminar</label>
+<label><input type="radio" name="q4" value="0"> Porque o Boss ataca primeiro</label>
+<h3>5. Em qual posição na ordem de ataque o &quot;Boss&quot; sempre ficará?</h3>
+<label><input type="radio" name="q5" value="0"> Primeiro</label>
+<label><input type="radio" name="q5" value="0"> Na ordem da Agilidade dele</label>
+<label><input type="radio" name="q5" value="1"> Por último</label>
+<h3>6. Faça as três etapas na prática:</h3>
+<p>R:</p><textarea rows="12"></textarea>
+<p><button onclick="corrigir()">Ver porcentagem</button></p>
+<div id="resultado" style="display:none;padding:14px;border-radius:11px;font-size:20px;font-weight:bold;text-align:center"></div>
+</div>
+<div class="actions"><button onclick="ir(4)">Voltar</button></div>
+</section>
   </main>
 <script>
 function ir(n){
