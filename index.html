@@ -16,7 +16,7 @@ h2{color:#edcf91}h3{color:#d7b77a}
 pre{white-space:pre-wrap;background:#15120e;border:1px solid #59452d;border-radius:10px;padding:11px}
 .card{background:#17130f;border:1px solid #59452d;border-radius:11px;padding:11px;margin:8px 0}
 .card p{white-space:pre-wrap}
-label{display:block;margin:6px 0;padding:8px 10px;border:1px solid #59452d;border-radius:9px;background:#191510}
+textarea{width:100%;box-sizing:border-box;padding:10px;border-radius:8px;background:#15120e;color:#f4ead8;border:1px solid #59452d;font:16px Arial}
 .actions{display:flex;gap:9px;justify-content:space-between;position:sticky;bottom:10px;background:#17130f;padding:8px;border:1px solid #59452d;border-radius:999px}
 button{background:#bd8738;color:#1b140c;border:0;border-radius:999px;padding:10px 16px;font-weight:bold}
 </style>
@@ -94,7 +94,7 @@ Atk: 0
 Def: 0
 Uso: Preparação
 Descrição: Cria clones ilusórios que confundem o inimigo. Ative na preparação e declare nos Ativos. Sozinho, não causa dano.</p></div>
-<div class="card"><h3>🪵 Kawarimi</h3><p>Custo: 700 Ck
+<div class="card"><h3>🪵 Kawarimi</h3><p>Custo: 400 Ck
 Atk: 0
 Def: 0
 Uso: Combate (Desvio)
@@ -149,104 +149,6 @@ Ativos/ equipados:
 <div class="actions"><button onclick="ir(3)">Voltar</button><button onclick="ir(5)">Avançar</button></div>
 </section>
 <section>
-<div class="panel"><h2>Você terminou a Academia 🎓</h2>
-<p>Agora você já sabe ler seu card, usar os cards iniciais e montar sua jogada nas 4 etapas do combate.</p>
-<div class="notice"><strong>Próximo passo:</strong> chegando na vila, você passará pelo <strong>teste dos guizos</strong>. Boa sorte, acadêmico.</div>
-<p>— Shino Sensei</p>
-</div>
-<div class="actions"><button onclick="ir(5)">Voltar</button><span></span></div>
-</section>
-</main>
-<script>
-function ir(n){
-  document.querySelectorAll('section').forEach(function(s,i){
-    s.classList.toggle('active', i===n);
-  });
-  window.scrollTo(0,0);
-}
-var perguntas=[
-["Oponente tem Def 1.500. Seu Atk é 1.000 e você equipou Kunai (+1.000). Seu ataque passa?",["Sim, Atk total 2.000 passa da Def","Não, Kunai não soma no Atk","Só passa se usar Bunshin junto"],0],
-["Você tem 600 de Ck. Dá pra usar Kawarimi (700 Ck)?",["Dá, fica devendo 100","Não, Ck insuficiente","Dá se tiver Kunai equipada"],1],
-["Ativou Bunshin mas esqueceu de declarar nos Ativos. O juiz pode considerar o quê?",["Que tá ativo do mesmo jeito","Que você tá lutando sem nada","Que você perdeu na hora"],1],
-["Você e o oponente têm a mesma Agilidade. Quem age primeiro?",["Quem apresentou o card primeiro","Quem tem mais Hp","O Boss"],0],
-["Quer lançar Shuriken. Em qual etapa?",["Preparação, equipando ela","Apresentação","Só no Combate, ela não equipa"],2],
-["Seu Ck zerou mas seu Hp tá cheio. E aí?",["A luta pode terminar, você não consegue continuar","Nada acontece","Seu Hp zera junto"],0],
-["Na Apresentação, seu Atk é 1.000. O que você escreve?",["Atk: 2.000 (Kunai)","Atk: 1.000, sem somar a Kunai ainda","Não precisa escrever Atk"],1],
-["Oponente atacou e você quer escapar sem perder Hp. Usa o quê?",["Bunshin","Kawarimi, gastando 700 Ck","Shuriken"],1],
-["Você tem 1.000 Ck. Usou Bunshin (500 Ck). Sobrou quanto?",["1.000 Ck","500 Ck","0 Ck"],1],
-["Com 500 Ck sobrando, dá pra usar Kawarimi (700 Ck)?",["Não, falta Ck","Dá, sobra 200","Dá se declarar nos Ativos"],0],
-["Oponente tem Hp 1.000 e Def 500. Você lança Shuriken (Atk 2.000). E aí?",["Nada acontece","Ele perde só 500 de Hp","O Atk passa da Def e o Hp dele zera"],2],
-["Você tem 800 Ag. Equipou Kunai (200 Ag) e quer lançar Shuriken (500 Ag). Dá?",["Dá, gasta 700 no total e sobra 100","Não, Shuriken gasta Ck","Não, só uma arma por luta"],0],
-["Contra um Boss, em que ordem ele age?",["Primeiro, porque é o mais forte","Por último, sempre","Na ordem da Agilidade dele"],1],
-["No Combate, suas opções de ataque como acadêmico são:",["Rasengan, Chidori e Kunai","Kunai, Shuriken ou atacar você mesmo","Só Bunshin"],1],
-["Já declarou Kunai e Bunshin nos Ativos. Precisa mandar os cards de novo no Combate?",["Sim, toda rodada","Não, depois é só no Passo. Card novo só pra habilidade nova ou Shuriken","Sim, mas só o do Bunshin"],1]
-];
-var html='';
-perguntas.forEach(function(q,i){
-  html+='<h3>'+(i+1)+'. '+q[0]+'</h3>';
-  q[1].forEach(function(op,j){
-    html+='<label><input type="radio" name="n'+i+'" value="'+(j===q[2]?1:0)+'"> '+op+'</label>';
-  });
-});
-document.getElementById('perguntas').innerHTML=html;
-function corrigir(){
-  var pontos=0,faltou=0,total=15;
-  for(var i=0;i<total;i++){
-    var m=document.querySelector('input[name="n'+i+'"]:checked');
-    if(!m) faltou++; else if(m.value==='1') pontos++;
-  }
-  var caixa=document.getElementById('resultado');
-  caixa.style.display='block';
-  if(faltou>0){
-    caixa.style.background='#5a3a1a';caixa.style.color='#ffd9a0';
-    caixa.textContent='Faltou responder '+faltou+' pergunta(s) vei!';
-  }else{
-    var pct=Math.round(pontos/total*100),aprovado=pct>=70;
-    caixa.style.background=aprovado?'#1e4d2b':'#5a1f1f';
-    caixa.style.color=aprovado?'#b6f0c2':'#ffc2c2';
-    caixa.innerHTML=(aprovado?'✅ APROVADO!':'❌ REPROVADO')+'<br><span style="font-size:44px">'+pct+'%</span><br>Você acertou '+pontos+' de '+total+' questões<br><div style="background:#00000055;border-radius:999px;height:16px;margin-top:12px;overflow:hidden"><div style="background:'+(aprovado?'#4caf50':'#e53935')+';height:100%;width:'+pct+'%"></div></div><br>'+(aprovado?'Tá pronto pro teste dos guizos!':'Volta nas páginas e tenta de novo.');
-  }
-  caixa.scrollIntoView({behavior:'smooth'});
-}
-</script>
-</body>
-</html>
-<section>
 <div class="panel"><h2>Questionário de Admissão</h2>
 <p>Responda para testar seus conhecimentos antes de eu te aprovar:</p>
-
-<h3>1. O que acontece se você esquecer de colocar "Ativo/Equipado" na sua ação de combate?</h3>
-<p>R:</p>
-<textarea rows="3" style="width:100%;padding:10px;border-radius:8px"></textarea>
-
-<h3>2. Qual atributo é o critério de desempate caso dois jogadores tenham a mesma Agilidade?</h3>
-<p>R:</p>
-<textarea rows="3" style="width:100%;padding:10px;border-radius:8px"></textarea>
-
-<h3>3. Em qual etapa você deve ativar seu Doujutsu/Equipamento?</h3>
-<p>R:</p>
-<textarea rows="3" style="width:100%;padding:10px;border-radius:8px"></textarea>
-
-<h3>4. Por que é perigoso gastar todo o seu CK (Chakra) ou Ag (Agilidade) rapidamente?</h3>
-<p>R:</p>
-<textarea rows="3" style="width:100%;padding:10px;border-radius:8px"></textarea>
-
-<h3>5. Em qual posição na ordem de ataque o "Boss" sempre ficará?</h3>
-<p>R:</p>
-<textarea rows="3" style="width:100%;padding:10px;border-radius:8px"></textarea>
-
-<h3>6. Faça as três etapas na prática:</h3>
-<p>R:</p>
-<textarea rows="12" style="width:100%;padding:10px;border-radius:8px" placeholder="Apresentação:&#10;&#10;Preparação:&#10;&#10;Combate:"></textarea>
-
-</div>
-<div class="actions"><button onclick="ir(4)">Voltar</button><button onclick="ir(6)">Avançar</button></div>
-</section>
-<script>
-function ir(n){
-  document.querySelectorAll('section').forEach(function(s,i){
-    s.classList.toggle('active', i===n);
-  });
-  window.scrollTo(0,0);
-}
-</script>
+<h3>1. O que acontece se 
