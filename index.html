@@ -187,6 +187,25 @@ function ir(n){
   });
   window.scrollTo(0,0);
 }
+  function corrigir(){
+  var pontos=0,faltou=0;
+  for(var i=1;i<=5;i++){
+    var m=document.querySelector('input[name="q'+i+'"]:checked');
+    if(!m) faltou++; else if(m.value==='1') pontos++;
+  }
+  var caixa=document.getElementById('resultado');
+  caixa.style.display='block';
+  if(faltou>0){
+    caixa.style.background='#5a3a1a';caixa.style.color='#ffd9a0';
+    caixa.textContent='Faltou responder '+faltou+' pergunta(s)!';
+  }else{
+    var pct=pontos/5*100,aprovado=pct>=70;
+    caixa.style.background=aprovado?'#1e4d2b':'#5a1f1f';
+    caixa.style.color=aprovado?'#b6f0c2':'#ffc2c2';
+    caixa.innerHTML=(aprovado?'✅ APROVADO!':'❌ REPROVADO')+'<br><span style="font-size:44px">'+pct+'%</span><br>Você acertou '+pontos+' de 5 questões';
+  }
+  caixa.scrollIntoView({behavior:'smooth'});
+  }
 </script>
 </body>
 </html>
