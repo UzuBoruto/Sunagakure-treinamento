@@ -160,29 +160,56 @@ Ativos/ equipados:
 <section>
 <div class="panel"><h2>Questionário de Admissão</h2>
 <p>Responda para testar seus conhecimentos antes de eu te aprovar:</p>
-<h3>1. O que acontece se você esquecer de colocar &quot;Ativo/Equipado&quot; na sua ação de combate?</h3>
-<label><input type="radio" name="q1" value="0"> Nada, o juiz lembra</label>
-<label><input type="radio" name="q1" value="1"> O juiz considera que você está lutando sem nada</label>
-<label><input type="radio" name="q1" value="0"> Você perde na hora</label>
-<h3>2. O que desempata caso dois jogadores tenham a mesma Agilidade?</h3>
-<label><input type="radio" name="q2" value="0"> Quem tem maior Atk</label>
-<label><input type="radio" name="q2" value="1"> Quem se apresentou primeiro</label>
-<label><input type="radio" name="q2" value="0"> Quem tem maior Def</label>
-<label><input type="radio" name="q2" value="0"> Quem tem maior Ck</label>
-<h3>3. Em qual etapa você deve ativar seu Doujutsu/Equipamento?</h3>
-<label><input type="radio" name="q3" value="0"> Apresentação</label>
-<label><input type="radio" name="q3" value="1"> Preparação</label>
-<label><input type="radio" name="q3" value="0"> Finalização</label>
-<h3>4. Por que é perigoso gastar todo o seu CK (Chakra) ou Ag (Agilidade) rapidamente?</h3>
-<label><input type="radio" name="q4" value="0"> Porque seu Hp diminui junto</label>
-<label><input type="radio" name="q4" value="1"> Porque você fica sem conseguir lutar e a luta pode terminar</label>
-<label><input type="radio" name="q4" value="0"> Porque o Boss ataca primeiro</label>
-<h3>5. Em qual posição na ordem de ataque o &quot;Boss&quot; sempre ficará?</h3>
-<label><input type="radio" name="q5" value="0"> Primeiro</label>
-<label><input type="radio" name="q5" value="0"> Na ordem da Agilidade dele</label>
-<label><input type="radio" name="q5" value="1"> Por último</label>
-<h3>6. Faça as três etapas na prática:</h3>
-<p>R:</p><textarea rows="12"></textarea>
+<h3>1. Na apresentação, o que você manda?</h3>
+<label><input type="radio" name="q1" value="0"> Card + Atk somado com a kunai</label><br>
+<label><input type="radio" name="q1" value="1"> Card + Atk original do personagem</label><br>
+<label><input type="radio" name="q1" value="0"> Card + Atk somado com o bunshin</label><br>
+<label><input type="radio" name="q1" value="0"> Card + Atk somado com a shuriken</label>
+<h3>2. Equipar a kunai e ativar o bunshin, onde e por quanto?</h3>
+<label><input type="radio" name="q2" value="0"> Combate, 200 Ag e 500 Ck</label><br>
+<label><input type="radio" name="q2" value="0"> Preparação, 500 Ag e 200 Ck</label><br>
+<label><input type="radio" name="q2" value="1"> Preparação, 200 Ag e 500 Ck</label><br>
+<label><input type="radio" name="q2" value="0"> Apresentação, 200 Ag e 500 Ck</label>
+<h3>3. Atk 1.000 com a kunai equipada, no combate fica:</h3>
+<label><input type="radio" name="q3" value="0"> 1.500</label><br>
+<label><input type="radio" name="q3" value="0"> 2.500</label><br>
+<label><input type="radio" name="q3" value="0"> 1.000</label><br>
+<label><input type="radio" name="q3" value="1"> 2.000</label>
+<h3>4. Qual desses não entra na preparação?</h3>
+<label><input type="radio" name="q4" value="0"> Kunai, que soma no Atk</label><br>
+<label><input type="radio" name="q4" value="1"> Shuriken, que é de arremesso</label><br>
+<label><input type="radio" name="q4" value="0"> Bunshin, que cria clones</label><br>
+<label><input type="radio" name="q4" value="0"> Doujutsu, que fica ativo</label>
+<h3>5. Pra escapar de um ataque sem perder Hp:</h3>
+<label><input type="radio" name="q5" value="0"> Kawarimi, gastando 500 Ck</label><br>
+<label><input type="radio" name="q5" value="0"> Shuriken, gastando 400 Ag</label><br>
+<label><input type="radio" name="q5" value="1"> Kawarimi, gastando 400 Ck</label><br>
+<label><input type="radio" name="q5" value="0"> Kunai, gastando 400 Ag</label>
+<h3>6. Atacou sem declarar os Ativos/Equipados, o juiz considera:</h3>
+<label><input type="radio" name="q6" value="0"> Que você tá com a kunai equipada</label><br>
+<label><input type="radio" name="q6" value="0"> Que você tá só com o bunshin ativo</label><br>
+<label><input type="radio" name="q6" value="1"> Que você tá lutando sem nada</label><br>
+<label><input type="radio" name="q6" value="0"> Que você tá com tudo equipado</label>
+<h3>7. Mesma Agilidade dos dois lados, age primeiro quem:</h3>
+<label><input type="radio" name="q7" value="0"> Apresentou o card por último</label><br>
+<label><input type="radio" name="q7" value="0"> Tem o maior Atk no card</label><br>
+<label><input type="radio" name="q7" value="0"> Tem o maior Hp no card</label><br>
+<label><input type="radio" name="q7" value="1"> Apresentou o card primeiro</label>
+<h3>8. No treino, na ordem de ação o Boss fica:</h3>
+<label><input type="radio" name="q8" value="0"> Primeiro, antes do aluno</label><br>
+<label><input type="radio" name="q8" value="1"> Por último, depois do aluno</label><br>
+<label><input type="radio" name="q8" value="0"> Na ordem da Agilidade dele</label><br>
+<label><input type="radio" name="q8" value="0"> Junto, ao mesmo tempo</label>
+<h3>9. Gastou todo o Ck e toda a Ag, então você:</h3>
+<label><input type="radio" name="q9" value="0"> Recupera metade no próximo turno</label><br>
+<label><input type="radio" name="q9" value="0"> Continua lutando só com a kunai</label><br>
+<label><input type="radio" name="q9" value="1"> Fica sem conseguir lutar</label><br>
+<label><input type="radio" name="q9" value="0"> Passa a atacar só com shuriken</label>
+<h3>10. A luta finaliza quando:</h3>
+<label><input type="radio" name="q10" value="0"> O Hp zera ou o Atk zera</label><br>
+<label><input type="radio" name="q10" value="1"> O Hp zera ou o recurso acaba</label><br>
+<label><input type="radio" name="q10" value="0"> O Ck zera ou a Def zera</label><br>
+<label><input type="radio" name="q10" value="0"> A Ag zera ou o Hp enche</label>
 <div class="actions"><button onclick="ir(4)">Voltar</button><button onclick="finalizar()">Obter resultado</button></div>
 </div>
 </section>
