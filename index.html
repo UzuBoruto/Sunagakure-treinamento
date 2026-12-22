@@ -177,7 +177,7 @@ Ativos/ equipados:
 <p><button onclick="corrigir()">Ver porcentagem</button></p>
 <div id="resultado" style="display:none;padding:14px;border-radius:11px;font-size:20px;font-weight:bold;text-align:center"></div>
 </div>
-<div class="actions"><button onclick="ir(4)">Voltar</button><button onclick="finalizar()">Finalizar teste</button></div>
+<div class="actions"><button onclick="ir(15)">Voltar</button><button onclick="finalizar()">Obter resultado</button></div>
 </section>
   <section>
 <div class="panel" style="text-align:center">
@@ -237,7 +237,7 @@ function ir(n){
   document.getElementById('resumoFinal').textContent='Você acertou '+pontos+' de 5 questões'+(pct>=70?' e foi APROVADO! ✅':' e foi REPROVADO ❌');
   document.getElementById('errosFinal').innerHTML=erros||'<p style="text-align:center">🌟 Você não errou nenhuma questão!</p>';
   document.querySelectorAll('input,textarea,button').forEach(function(el){el.disabled=true;});
-  ir(6);
+  ir(16);
   }
 </script>
 </body>
