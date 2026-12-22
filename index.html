@@ -216,6 +216,29 @@ function ir(n){
   }
   caixa.scrollIntoView({behavior:'smooth'});
   }
+  function finalizar(){
+  var gabarito=[
+    '1. O juiz considera que você está lutando sem nada',
+    '2. Quem se apresentou primeiro',
+    '3. Preparação',
+    '4. Porque você fica sem conseguir lutar e a luta pode terminar',
+    '5. Por último'
+  ];
+  var pontos=0,faltou=0,erros='';
+  for(var i=1;i<=5;i++){
+    var m=document.querySelector('input[name="q'+i+'"]:checked');
+    if(!m) faltou++;
+    else if(m.value==='1') pontos++;
+    else erros+='<p>❌ Você errou a questão '+gabarito[i-1].split('.')[0]+'.<br>Resposta certa: <b>'+gabarito[i-1]+'</b></p>';
+  }
+  if(faltou>0){alert('Faltou responder '+faltou+' pergunta(s)!');return;}
+  var pct=pontos/5*100;
+  document.getElementById('pctFinal').textContent=pct+'%';
+  document.getElementById('resumoFinal').textContent='Você acertou '+pontos+' de 5 questões'+(pct>=70?' e foi APROVADO! ✅':' e foi REPROVADO ❌');
+  document.getElementById('errosFinal').innerHTML=erros||'<p style="text-align:center">🌟 Você não errou nenhuma questão!</p>';
+  document.querySelectorAll('input,textarea,button').forEach(function(el){el.disabled=true;});
+  ir(6);
+  }
 </script>
 </body>
 </html>
