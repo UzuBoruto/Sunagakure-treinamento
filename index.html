@@ -152,3 +152,15 @@ Ativos/ equipados:
 <div class="panel"><h2>Questionário de Admissão</h2>
 <p>Responda para testar seus conhecimentos antes de eu te aprovar:</p>
 <h3>1. O que acontece se 
+
+  </main>
+<script>
+function ir(n){
+  document.querySelectorAll('section').forEach(function(s,i){
+    s.classList.toggle('active', i===n);
+  });
+  window.scrollTo(0,0);
+}
+</script>
+</body>
+</html>
