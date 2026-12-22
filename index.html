@@ -148,16 +148,6 @@ Ativos/ equipados:
 </div>
 <div class="actions"><button onclick="ir(3)">Voltar</button><button onclick="ir(5)">Avançar</button></div>
 </section>
-
-<section>
-<div class="panel"><h2>Teste final da Academia</h2>
-<p>15 perguntas de situação real de luta. Precisa de pelo menos 70% pra passar.</p>
-<div id="perguntas"></div>
-<p><button onclick="corrigir()">Ver meu resultado</button></p>
-<div id="resultado" style="display:none;padding:14px;border-radius:11px;font-size:20px;font-weight:bold;text-align:center"></div>
-</div>
-<div class="actions"><button onclick="ir(4)">Voltar</button><button onclick="ir(6)">Avançar</button></div>
-</section>
 <section>
 <div class="panel"><h2>Você terminou a Academia 🎓</h2>
 <p>Agora você já sabe ler seu card, usar os cards iniciais e montar sua jogada nas 4 etapas do combate.</p>
@@ -252,3 +242,11 @@ function corrigir(){
 </div>
 <div class="actions"><button onclick="ir(4)">Voltar</button><button onclick="ir(6)">Avançar</button></div>
 </section>
+<script>
+function ir(n){
+  document.querySelectorAll('section').forEach(function(s,i){
+    s.classList.toggle('active', i===n);
+  });
+  window.scrollTo(0,0);
+}
+</script>
