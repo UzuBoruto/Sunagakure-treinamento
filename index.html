@@ -254,7 +254,35 @@ function finalizar(){
   document.getElementById('errosFinal').innerHTML=erros||'<p style="text-align:center">🌟 Você não errou nenhuma questão!</p>';
   document.querySelectorAll('input,textarea,button').forEach(function(el){el.disabled=true;});
   ir(6);
-}
+}function finalizar(){
+  var gabarito=[
+    '1. Card + Atk original do personagem',
+    '2. Preparação, 200 Ag e 500 Ck',
+    '3. 2.000',
+    '4. Shuriken, que é de arremesso',
+    '5. Kawarimi, gastando 400 Ck',
+    '6. Que você tá lutando sem nada',
+    '7. Apresentou o card primeiro',
+    '8. Por último, depois do aluno',
+    '9. Fica sem conseguir lutar',
+    '10. O Hp zera ou o recurso acaba'
+  ];
+  var pontos=0,faltou=0,erros='';
+  for(var i=1;i<=10;i++){
+    var m=document.querySelector('input[name="q'+i+'"]:checked');
+    if(!m) faltou++;
+    else if(m.value==='1') pontos++;
+    else erros+='<p>❌ Você errou a questão '+i+'.<br>Resposta certa: <b>'+gabarito[i-1]+'</b></p>';
+  }
+  if(faltou>0){alert('Faltou responder '+faltou+' pergunta(s)!');return;}
+  var pct=pontos/10*100;
+  document.getElementById('pctFinal').textContent=pct+'%';
+  document.getElementById('resumoFinal').textContent='Você acertou '+pontos+' de 10 questões'+(pct>=70?' e foi APROVADO! ✅':' e foi REPROVADO ❌');
+  document.getElementById('avisoFinal').textContent=pct>=70?'Aprovado no teórico. Agora é o teste dos guizos na vila.':'';
+  document.getElementById('errosFinal').innerHTML=erros||'<p style="text-align:center">🌟 Você não errou nenhuma questão!</p>';
+  document.querySelectorAll('input,textarea,button').forEach(function(el){el.disabled=true;});
+  ir(6);
+    }
 </script>
 </body>
 </html>
